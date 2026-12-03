@@ -1,0 +1,30 @@
+name: Public web install checks
+
+on:
+  schedule:
+    - cron: "27 */6 * * *"
+  workflow_dispatch:
+  deployment_status:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cabildo-public-web-installs
+  cancel-in-progress: false
+
+jobs:
+  check-installs:
+    if: >-
+      github.event_name != 'deployment_status' ||
+      (github.event.deployment_status.state == 'success' &&
+       (github.event.deployment.environment == 'Production' ||
+        github.event.deployment.environment == 'production'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+      - run: python3 scripts/check_web_installs.py
