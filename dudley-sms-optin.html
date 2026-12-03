@@ -7,17 +7,18 @@
 <title>Dudley SMS Opt-In — Cabildo Companies</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1a1713;--ink-soft:#5c554d;--cream:#f7f3ec;--warm-white:#fdfaf6;--rule:#e4ddd4;--gold:#b8935a;}
+:root{--ink:#1a1713;--ink-soft:#5c554d;--cream:#f7f3ec;--warm-white:#fdfaf6;--rule:#e4ddd4;--gold:#725129;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;}
-a{color:var(--gold);text-decoration:none;}
+a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;}
 a:hover{text-decoration:underline;}
 nav{padding:28px 52px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);}
 .wordmark{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;}
 .nav-back{font-size:13px;color:var(--ink-soft);}
 main{max-width:680px;margin:0 auto;padding:72px 52px 120px;}
 h1{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,56px);font-weight:500;line-height:1.1;margin-bottom:12px;}
-.effective{font-size:13px;color:var(--ink-soft);margin-bottom:52px;}
+.effective{font-size:13px;color:var(--ink-soft);margin-bottom:24px;}
 h2{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;margin:44px 0 12px;}
 p{color:var(--ink-soft);margin-bottom:16px;}
 ul{color:var(--ink-soft);padding-left:20px;margin-bottom:16px;}
@@ -36,7 +37,7 @@ ul li{margin-bottom:6px;}
 footer{padding:32px 52px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);}
 .footer-links{display:flex;gap:24px;}
 .footer-links a{color:var(--ink-soft);}
-@media(max-width:680px){nav,main,footer{padding-left:20px;padding-right:20px;}}
+@media(max-width:680px){nav,main,footer{padding-left:20px;padding-right:20px;}main{padding-top:32px}footer,.footer-links{flex-wrap:wrap;gap:12px}}
 </style>
 </head>
 <body>
@@ -47,20 +48,20 @@ footer{padding:32px 52px;border-top:1px solid var(--rule);display:flex;justify-c
 </nav>
 
 <main>
-  <h1>Dudley SMS Opt-In</h1>
+  <h1>How texting Dudley works</h1>
   <p class="effective">Program: Dudley by Cabildo Companies · Effective June 30, 2026</p>
 
-  <p>Dudley is a conversational SMS concierge operated by Cabildo Companies LLC. Users may opt in through supported Cabildo products, including Dudley and its Travel, People, Books, and DudVault rooms; Portage; Cour; and Routabout. Users text Dudley questions about their own saved content — household archives, memories, places, and travel plans — and Dudley replies. Traffic is user-initiated and conversational.</p>
-  <p>This page documents exactly how end users opt in to Dudley SMS, including a demonstration of the in-app opt-in screen, which normally appears behind an account login.</p>
+  <p><a href="https://mycour.app/app">Sign in to your archive</a>. In the Meet Dudley card, choose <strong>Save directly to contacts</strong>. If the card includes a phone number, send Dudley your first text from your registered number.</p>
+  <p>If you have already dismissed the card, check your saved contacts for Dudley. For help finding it, email <a href="mailto:hello@cabildocompanies.com">Cabildo support</a>.</p>
 
-  <h2>Path 1 — Consumer-initiated (user texts first)</h2>
+  <h2>When you send the first text</h2>
   <p>The user saves Dudley's contact card from inside the app and sends the first message themselves. Sending that first message constitutes opt-in. Dudley's first reply always identifies the program and includes opt-out and help instructions:</p>
   <div class="sample">Hi, it's Dudley — your Cabildo concierge. You're all set. Text me anytime about your people, places, and memories. Reply STOP to opt out, HELP for help.</div>
 
-  <h2>Path 2 — In-app request (web form behind login)</h2>
-  <p>Inside a signed-in Cabildo account screen, the user enters their phone number and checks an <strong>unchecked</strong> consent box to request an SMS introduction from Dudley. Consent is recorded with a timestamp, the source URL, and the exact version of the consent language shown. Because this screen requires an account login, the demonstration below reproduces it exactly:</p>
+  <h2>When you request an introduction</h2>
+  <p>If your signed-in account offers a text introduction, review the request before submitting your number. This example shows the program’s consent language.</p>
 
-  <div class="mockup" role="img" aria-label="Demonstration of the in-app opt-in form">
+  <div class="mockup" role="group" aria-label="Demonstration of the in-app opt-in form">
     <div class="mockup-label">In-app opt-in screen — demonstration</div>
     <h3>Text with Dudley</h3>
     <p class="sub">Get an intro text from Dudley, your concierge.</p>
@@ -71,7 +72,7 @@ footer{padding:32px 52px;border-top:1px solid var(--rule);display:flex;justify-c
     </div>
     <div class="btn">Send me an intro text</div>
   </div>
-  <p class="caption">The consent checkbox is never pre-checked. The button is disabled until the box is checked.</p>
+  <p class="caption">In this example, the checkbox starts unchecked. Request an introduction from your account when that option is available.</p>
 
   <h2>Program disclosures</h2>
   <ul>
