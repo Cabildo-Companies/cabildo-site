@@ -79,17 +79,6 @@ nav{max-width:1120px;margin:0 auto;padding:30px 52px;display:flex;align-items:ce
 .nav-links a{color:var(--on-suede-soft);}
 .nav-links a:hover{color:var(--on-suede);text-decoration:none;}
 
-/* hero */
-.hero{max-width:1120px;margin:0 auto;padding:110px 52px 96px;display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center;}
-.eyebrow{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--on-suede-soft);margin-bottom:26px;}
-.hero h1{font-family:var(--serif);font-size:clamp(50px,6.6vw,92px);font-weight:500;line-height:1.02;letter-spacing:-.015em;color:var(--on-suede);margin-bottom:30px;}
-.hero h1 em{font-style:italic;font-weight:400;color:var(--on-suede-italic);}
-.hero-sub{font-size:18px;color:var(--on-suede-soft);max-width:540px;line-height:1.65;}
-.hero-sub strong{color:var(--on-suede);font-weight:500;}
-.hero-aside{display:flex;flex-direction:column;align-items:center;gap:26px;text-align:center;}
-.hero-aside p{font-family:var(--serif);font-size:20px;font-style:italic;color:var(--on-suede-italic);line-height:1.4;max-width:280px;}
-
-/* the Dudley coin: exact recipe (Visual Language §1), never redrawn */
 .coin-ring{
   background:var(--steel-conic);
   box-shadow:0 12px 24px -8px rgba(0,0,0,.75),0 2px 4px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);
@@ -103,110 +92,41 @@ nav{max-width:1120px;margin:0 auto;padding:30px 52px;display:flex;align-items:ce
   display:flex;align-items:center;justify-content:center;
   font-family:var(--serif);font-weight:600;line-height:1;
 }
-.coin-hero{width:168px;height:168px;padding:6px;}
-.coin-hero .coin-disc{font-size:78px;padding-top:4px;}
+
 .coin-sm{width:40px;height:40px;}
 .coin-sm .coin-disc{font-size:18px;padding-top:1px;}
-
-/* products */
-.section{max-width:1120px;margin:0 auto;padding:88px 52px;}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:44px;}
-.section-head h2{font-family:var(--serif);font-size:clamp(32px,3.6vw,44px);font-weight:500;color:var(--on-suede);letter-spacing:-.01em;}
-.section-head p{font-size:14px;color:var(--on-suede-soft);max-width:380px;line-height:1.6;}
-.products{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
-
-/* heavy paper card with a steel rule along the top edge */
-.card{
-  position:relative;
-  background:linear-gradient(180deg,var(--paper),#f2ebdf);
-  color:var(--ink);
-  border-radius:6px;
-  box-shadow:0 30px 50px -28px rgba(0,0,0,.8),0 2px 6px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.05);
-  display:flex;flex-direction:column;
-  overflow:hidden;
+.hero,.section,footer{max-width:1120px;margin:auto;padding:32px 52px}
+.hero{padding-top:40px;padding-bottom:32px}
+.hero h1,.section h2,.card h3,.secondary h3{font-family:var(--serif);font-weight:500;line-height:1.1}
+.hero h1{font-size:clamp(40px,5vw,68px)}.hero em{color:var(--on-suede-italic)}
+.hero-sub{max-width:66ch;color:var(--on-suede);margin-top:12px}
+.jump-links,.actions,.footer-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.jump-links a,.secondary a,.about a,footer a{color:var(--on-suede-italic);text-decoration:underline;text-underline-offset:3px}
+.jump-links a,.footer-links a,.nav-links a{padding:5px 0}
+.group{margin-top:32px;scroll-margin:16px}
+.section h2{font-size:clamp(30px,3.4vw,42px);margin-bottom:14px}
+.products,.secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{display:flex;min-width:0;background:linear-gradient(155deg,var(--paper),#f1e9dc);color:var(--ink);border-radius:7px}
+.card-body{padding:23px;display:flex;flex-flow:column;align-items:flex-start;gap:12px;width:100%}
+.card-title{display:flex;align-items:center;gap:12px}
+.card h3,.secondary h3{font-size:29px}.identity{width:40px;height:40px;border-radius:10px}
+.card p{color:var(--ink-soft);font-size:15px;line-height:1.5}
+.card h3 small{display:block;font:500 14px var(--sans);color:var(--ink-soft);margin-top:4px}.transfer{flex-basis:100%}.actions{margin-top:auto}.card a,summary{color:#713d2d;text-decoration:underline;text-underline-offset:3px}
+.card .btn{display:inline-block;padding:10px 15px;border-radius:4px;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:600}
+summary{cursor:pointer}.install-help,.transfer,.actions a:not(.btn){font-size:14px}
+.install-help p,.install-help ul{margin-top:8px}.install-help ul{padding-left:20px}
+.qr{display:block;background:white;width:128px;height:128px;padding:12px;margin-top:10px}
+.secondary article{border-top:1px solid #786651;padding-top:14px}.secondary p{margin:6px 0;color:var(--on-suede-soft)}
+.about p{max-width:68ch}footer{border-top:1px solid #786651;display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px}
+:focus-visible{outline:3px solid #ad783b;outline-offset:3px}
+@media(max-width:700px){
+ nav,footer,.hero,.section,.rule-wrap{padding-left:20px;padding-right:20px}
+ nav{padding-top:15px;padding-bottom:15px;flex-wrap:wrap;gap:8px 20px}
+ .nav-links{gap:14px}.hero{padding-top:22px;padding-bottom:22px}
+ .section{padding-top:18px;padding-bottom:24px}.group{margin-top:22px}
+ .products,.secondary{grid-template-columns:1fr;gap:12px}.card-body{padding:18px}.transfer{display:none}
 }
-.card::before{content:'';position:absolute;left:0;right:0;top:0;height:3px;background:var(--steel-rule);}
-.card-body{padding:40px 40px 32px;flex:1;}
-.card-kicker{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:14px;display:flex;align-items:center;gap:10px;}
-.card-kicker::after{content:'';flex:1;height:1px;background:var(--stone);}
-.card h3{font-family:var(--serif);font-size:44px;font-weight:600;line-height:1;letter-spacing:-.01em;color:var(--ink);margin-bottom:8px;}
-.card .tag{font-family:var(--serif);font-size:21px;font-style:italic;color:var(--ink-soft);margin-bottom:20px;line-height:1.3;}
-.card p{font-size:15px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px;}
-.card p:last-child{margin-bottom:0;}
-.card p strong{color:var(--ink);font-weight:500;}
-.card p.note{font-size:14px;color:var(--ink);border-left:2px solid var(--terra);padding-left:12px;}
-.card p.note em{font-family:var(--serif);font-size:16px;}
-.btn{
-  margin-top:10px;align-self:flex-start;flex-shrink:0;
-  font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--cream);background:var(--ink);padding:14px 20px;border-radius:4px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 14px -8px rgba(0,0,0,.6);
-  white-space:nowrap;
-}
-.btn:hover{background:#3a332c;text-decoration:none;}
-
-
-.hero{padding-top:64px;padding-bottom:58px;}
-.hero .btn{display:inline-block;margin-top:24px;background:var(--cream);color:var(--ink);}
-.section{padding-top:48px;padding-bottom:48px;}
-.section-head{align-items:start;}
-.products{gap:16px;}
-.card-body{padding:25px 28px;display:flex;flex-direction:column;align-items:flex-start;}
-.card h3{font-size:32px;margin-bottom:12px;}
-.identity{width:52px;height:52px;border-radius:13px;margin-bottom:15px;}
-.card-body p{margin-bottom:18px;}
-.actions{margin-top:auto;display:flex;align-items:center;flex-wrap:wrap;gap:16px;}
-.actions .btn{margin:0;white-space:normal;}
-.actions a:not(.btn),.scan-link{color:#723e30;text-decoration:underline;text-underline-offset:3px;font-size:14px;}
-details{font-size:14px;}
-summary{cursor:pointer;}
-.qr{width:130px;height:130px;display:block;background:white;padding:12px;margin-top:10px;}
-.instructions{margin:0 0 24px;padding:16px 20px;background:#35281f;border:1px solid #766550;border-radius:6px;}
-.instructions summary{font-weight:600;}
-.instructions li{margin:8px 0 0 22px;}
-.about p{max-width:70ch;}
-.about a{color:var(--on-suede-italic);}
-.secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;}
-.secondary article{border-top:1px solid #776756;padding:16px 0;}
-.secondary h3{font-family:var(--serif);font-size:28px;font-weight:500;}
-.secondary p{color:var(--on-suede-soft);margin:4px 0 8px;}
-.secondary a{color:var(--on-suede-italic);text-decoration:underline;}
-:focus-visible{outline:3px solid #c1844d;outline-offset:4px;}
-/* footer */
-footer{max-width:1120px;margin:0 auto;padding:36px 52px 48px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--on-suede-soft);gap:20px;flex-wrap:wrap;}
-.footer-links{display:flex;gap:26px;flex-wrap:wrap;}
-.footer-links a{color:var(--on-suede-soft);letter-spacing:.06em;}
-.footer-links a:hover{color:var(--on-suede);}
-
-@media(max-width:920px){
-  .hero{grid-template-columns:1fr;gap:48px;padding-top:72px;}
-  .hero-aside{align-items:flex-start;text-align:left;}
-  .products{grid-template-columns:1fr;}
-  .house{grid-template-columns:1fr;gap:40px;}
-  .section-head{flex-direction:column;gap:12px;}
-}
-@media(max-width:640px){
-  nav,footer,.hero,.section,.house,.rule-wrap{padding-left:22px;padding-right:22px;}
-  .nav-links{gap:20px;}
-  .card-body{padding:30px 26px 26px;}
-  .card h3{font-size:38px;}
-  .get{padding:22px 26px;flex-wrap:wrap;}
-  .btn{width:100%;text-align:center;}
-  .nav-house,.wordmark small{display:none;}
-  .coin-hero{width:132px;height:132px;padding:5px;}
-  .coin-hero .coin-disc{font-size:60px;}
-}
-@media(prefers-reduced-motion:no-preference){
-  .card{transition:transform .35s ease,box-shadow .35s ease;}
-  .card:hover{transform:translateY(-3px);box-shadow:0 40px 60px -30px rgba(0,0,0,.85),0 2px 6px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06);}
-}
-
-@media(max-width:640px){
- nav{flex-wrap:wrap;gap:12px}.nav-links{flex-wrap:wrap;gap:14px}
- .secondary{grid-template-columns:1fr}.hero{display:block;padding-top:36px;padding-bottom:34px}
- .hero-aside{display:none}.hero .btn,.actions .btn{width:auto}.card-body{padding:22px}
- .section{padding-top:32px;padding-bottom:32px}
-}
+@media(pointer:coarse){.transfer{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body>
@@ -215,10 +135,9 @@ footer{max-width:1120px;margin:0 auto;padding:36px 52px 48px;display:flex;justif
 <nav>
   <a href="/" class="wordmark"><span class="coin-ring coin-sm" aria-hidden="true"><span class="coin-disc">D</span></span>Cabildo <small>Companies</small></a>
   <div class="nav-links">
-    <a href="#products">Get apps</a>
+    <a href="#products">Products</a>
     <a href="#house" class="nav-house">About</a>
     <a href="/privacy">Privacy</a>
-    <a href="https://admin.cabildocompanies.com/login">Sign in</a>
   </div>
 </nav>
 <div class="rule-wrap"><div class="rule"></div></div>
@@ -226,67 +145,77 @@ footer{max-width:1120px;margin:0 auto;padding:36px 52px 48px;display:flex;justif
 
 <main>
 <section class="hero">
-  <div><p class="eyebrow">Cabildo Companies</p>
-    <h1>Things worth<br><em>keeping.</em></h1>
-    <p class="hero-sub">A book you want to discuss. A place you want to remember. A question you want to ask your kids. We build apps for those moments, and tools for people who make a living asking good questions.</p>
-    <a class="btn" href="#products">Explore the apps</a>
-  </div>
-  <div class="hero-aside" aria-hidden="true"><span class="coin-ring coin-hero"><span class="coin-disc">D</span></span></div>
+  <h1>Things worth <em>keeping.</em></h1>
+  <p class="hero-sub">Cabildo makes reading and reflection apps for families and schools, travel guides for curious travelers, and research tools for working teams.</p>
 </section>
 <div class="rule-wrap"><div class="rule"></div></div>
-<section class="section" id="products" aria-labelledby="apps-title">
-  <div class="section-head"><h2 id="apps-title">Get the apps</h2><p>Choose a product to open its website. Install it from there to give it its own icon on your device, or keep using it in your browser.</p></div>
-  <details class="instructions"><summary>How to install a web app on your device</summary><ul>
-    <li><strong>iPhone or iPad</strong> — In Safari on the product website, tap Share, then Add to Home Screen. If you see Open as Web App, turn it on and tap Add.</li>
-    <li><strong>Android</strong> — Open the product in Chrome. In the browser menu, choose Add to Home screen or Install app and confirm.</li>
-    <li><strong>Computer or Chromebook</strong> — In Chrome, select the install icon in the address bar, or open the menu and choose Cast, save, and share, then Install page as app.</li>
-  </ul></details>
-  <div class="products">
-    <article class="card" id="dudley"><div class="card-body">
-      <img class="identity" src="/assets/products/dudley.png" alt="" width="52" height="52">
-      <h3>Dudley</h3><p>An everyday AI companion for thinking through a question and keeping track of the people and places that matter to you. Find People and DudVault inside Dudley.</p>
-      <div class="actions"><a class="btn" href="/get/dudley">Get Dudley</a></div>
+<section class="section directory" id="products" aria-label="Product directory">
+  <div class="jump-links" aria-label="Product categories"><a href="#reading">Reading and learning</a><a href="#everyday">Everyday life</a><a href="#travel">Travel and cooking</a><a href="#work">Work and research</a></div>
+  <section id="reading" class="group"><h2>Reading and learning</h2><div class="products">
+<article class="card" id="veyay"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/veyay.png" alt="" width="52" height="52"><h3>Veyay</h3></div><p>Read a passage with an AI coach and find the line that supports your interpretation.</p>
+      <div class="actions"><a class="btn" href="/get/veyay">Explore Veyay</a><a href="https://veyay.app/install">How to install</a><details class="transfer"><summary class="scan-link">Scan to open on your phone</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/veyay" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m1 0h1m2 0h2m1 0h1m2 0h5m1 0h1m2 0h7M0 1.5h1m5 0h1m3 0h1m2 0h1m1 0h3m3 0h1m2 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m3 0h1m2 0h6m3 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m4 0h2m1 0h1m4 0h2m1 0h3m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h5m1 0h1m1 0h3m2 0h3m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m3 0h2m3 0h1m1 0h3m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m4 0h1m5 0h1m2 0h1M1 8.5h7m3 0h2m2 0h1m1 0h1m4 0h3m2 0h2m3 0h1M0 9.5h1m2 0h3m5 0h2m2 0h2m1 0h3m2 0h1m2 0h2m1 0h2m1 0h1M2 10.5h1m1 0h1m1 0h2m3 0h1m1 0h4m1 0h1m1 0h2m3 0h1m2 0h1m1 0h2M1 11.5h2m5 0h1m1 0h1m3 0h1m6 0h2m1 0h2m2 0h3m1 0h1M1 12.5h1m4 0h11m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h2M1 13.5h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h3M0 14.5h5m1 0h1m1 0h1m3 0h2m2 0h2m1 0h1m2 0h1m2 0h2m1 0h2m1 0h1M0 15.5h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h3m2 0h4m2 0h2m2 0h2M2 16.5h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m3 0h1M0 17.5h3m1 0h2m2 0h1m1 0h1m3 0h7m2 0h1m2 0h2m1 0h2m1 0h1M0 18.5h1m2 0h1m2 0h1m5 0h1m1 0h1m2 0h2m3 0h1m1 0h2m1 0h2m1 0h1M0 19.5h1m1 0h2m6 0h3m1 0h2m1 0h1m5 0h2m2 0h6M2 20.5h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m3 0h3m1 0h1m2 0h3M0 21.5h1m3 0h2m2 0h1m1 0h1m4 0h2m1 0h1m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1M0 22.5h1m5 0h1m3 0h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h1m3 0h2m1 0h1M0 23.5h1m2 0h1m1 0h1m2 0h2m3 0h2m6 0h3m1 0h2m1 0h3m1 0h1M0 24.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h6m1 0h1m1 0h1m1 0h5m2 0h1M8 25.5h1m2 0h1m2 0h1m1 0h6m2 0h1m3 0h1m1 0h3M0 26.5h7m1 0h2m1 0h1m4 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2M0 27.5h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h5m3 0h4M0 28.5h1m1 0h3m1 0h1m1 0h5m1 0h2m1 0h3m1 0h1m2 0h6m1 0h1M0 29.5h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m2 0h1m1 0h4m2 0h2m2 0h1M0 30.5h1m1 0h3m1 0h1m1 0h2m4 0h1m2 0h3m2 0h1m1 0h1m1 0h2m1 0h2M0 31.5h1m5 0h1m1 0h2m2 0h4m1 0h1m1 0h5m1 0h2m1 0h1m1 0h1M0 32.5h7m2 0h2m4 0h3m1 0h1m2 0h6m3 0h1"/></svg></details></div>
     </div></article>
-    <article class="card" id="portage"><div class="card-body">
-      <img class="identity" src="/assets/products/portage.png" alt="" width="52" height="52">
-      <h3>Portage</h3><p>Explore landmarks and plan road trips in Travel. Switch to TV to bring albums and programs to the living room.</p>
-      <div class="actions"><a class="btn" href="/get/portage">Get Portage</a><a href="https://myportage.app/frame">Open TV</a><details><summary class="scan-link">Scan to open</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/portage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m1 0h3m1 0h3m2 0h5m1 0h1m2 0h7M0 1.5h1m5 0h1m2 0h2m3 0h1m2 0h1m3 0h2m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h4m1 0h5m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h3m3 0h2m2 0h2m1 0h2m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h4m1 0h1m1 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m2 0h2m5 0h1m1 0h3m1 0h1m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h3m1 0h1m4 0h1m1 0h2M1 8.5h7m1 0h2m2 0h1m1 0h3m4 0h1m1 0h1m2 0h2m3 0h1M3 9.5h1m1 0h1m2 0h2m1 0h5m2 0h4m1 0h1m2 0h2m1 0h2m1 0h1M0 10.5h1m2 0h1m2 0h3m1 0h1m2 0h2m3 0h1m1 0h2m3 0h1m2 0h1m1 0h2M0 11.5h1m6 0h3m1 0h1m2 0h1m6 0h2m1 0h2m2 0h3m1 0h1M1 12.5h1m3 0h2m1 0h2m2 0h1m1 0h2m2 0h1m3 0h2m1 0h1m1 0h3m1 0h2M2 13.5h1m5 0h1m3 0h1m3 0h1m3 0h1m2 0h1m1 0h2m3 0h3M0 14.5h1m1 0h1m1 0h1m1 0h3m3 0h3m1 0h4m2 0h1m2 0h2m1 0h2m1 0h1M0 15.5h1m1 0h1m1 0h2m2 0h1m1 0h2m2 0h1m1 0h1m1 0h6m1 0h2m2 0h2M0 16.5h1m2 0h1m1 0h4m4 0h3m2 0h2m2 0h4m1 0h2m3 0h1M0 17.5h1m2 0h2m2 0h1m2 0h1m3 0h2m1 0h5m1 0h1m2 0h2m1 0h2m1 0h1M2 18.5h1m2 0h2m2 0h1m1 0h1m2 0h2m1 0h1m4 0h1m1 0h2m1 0h2m1 0h1M1 19.5h2m4 0h1m1 0h2m1 0h2m3 0h2m2 0h4m2 0h6M0 20.5h1m2 0h1m2 0h2m2 0h1m1 0h2m1 0h1m4 0h1m1 0h1m1 0h1m2 0h3M0 21.5h3m2 0h1m2 0h1m1 0h3m1 0h1m3 0h1m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1M0 22.5h1m1 0h1m3 0h4m1 0h2m2 0h4m1 0h1m3 0h1m3 0h2m1 0h1M0 23.5h1m2 0h2m4 0h1m2 0h5m1 0h1m2 0h2m1 0h3m1 0h3M0 24.5h1m2 0h1m2 0h6m4 0h3m1 0h1m1 0h1m1 0h5m3 0h1M8 25.5h1m2 0h2m1 0h1m1 0h6m2 0h1m3 0h1m1 0h3M0 26.5h7m1 0h2m1 0h1m1 0h1m6 0h5m1 0h1m1 0h1m1 0h2M0 27.5h1m5 0h1m1 0h3m2 0h6m1 0h5m3 0h4M0 28.5h1m1 0h3m1 0h1m1 0h4m1 0h1m5 0h1m1 0h1m2 0h6m1 0h1M0 29.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h5m2 0h1m2 0h3m2 0h2m2 0h1M0 30.5h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h2m1 0h2M0 31.5h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h8m1 0h2m1 0h1m1 0h1M0 32.5h7m2 0h2m1 0h1m1 0h1m2 0h1m1 0h1m2 0h6m3 0h1"/></svg></details></div>
+<article class="card" id="resilience"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/resilience.png" alt="" width="52" height="52"><h3>Resilience Learning</h3></div><p>In Resilience Socratic, read a story with your class, discuss a character’s choice and explain what you would do.</p>
+      <div class="actions"><a class="btn" href="/get/resilience">Explore Resilience Learning</a><a href="https://resiliencelearning.app/install">How to install</a><details class="transfer"><summary class="scan-link">Scan to open on your phone</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/resilience" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m2 0h1m1 0h3m3 0h2m2 0h1m1 0h1m2 0h7m-33 1h1m5 0h1m2 0h3m3 0h3m1 0h2m3 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h5m1 0h1m4 0h3m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m5 0h1m1 0h1m2 0h3m6 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h6m1 0h4m2 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h2m1 0h3m1 0h3m1 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-22 1h1m5 0h2m2 0h2m-22 1h1m2 0h1m1 0h1m1 0h5m1 0h2m1 0h1m1 0h4m1 0h2m1 0h2m1 0h1m-31 1h6m3 0h1m2 0h3m3 0h1m2 0h1m1 0h1m1 0h1m3 0h3m-30 1h11m1 0h1m1 0h2m2 0h2m1 0h3m3 0h1m1 0h1m-32 1h2m3 0h1m2 0h1m4 0h3m1 0h2m2 0h3m1 0h1m6 0h1m-33 1h1m1 0h1m3 0h7m1 0h3m1 0h6m2 0h1m1 0h2m-29 1h1m1 0h3m1 0h2m4 0h4m2 0h3m1 0h1m3 0h1m2 0h1m-30 1h1m2 0h1m1 0h2m1 0h1m1 0h4m2 0h1m2 0h1m2 0h4m3 0h2m-32 1h1m1 0h1m4 0h4m1 0h1m2 0h1m2 0h1m1 0h2m1 0h4m1 0h1m-28 1h1m1 0h1m2 0h4m2 0h3m1 0h2m1 0h4m1 0h1m1 0h1m1 0h1m2 0h1m-25 1h1m2 0h1m1 0h1m1 0h3m4 0h1m1 0h1m1 0h1m3 0h3m-32 1h1m1 0h2m1 0h2m2 0h1m4 0h1m2 0h2m2 0h3m1 0h1m1 0h1m1 0h1m-30 1h2m3 0h1m3 0h3m1 0h2m1 0h1m1 0h1m2 0h1m5 0h1m3 0h2m-33 1h1m3 0h3m5 0h1m2 0h3m1 0h4m1 0h3m1 0h2m1 0h2m-33 1h2m2 0h2m2 0h1m2 0h2m1 0h5m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-30 1h1m1 0h3m3 0h1m3 0h3m1 0h1m1 0h1m1 0h2m6 0h2m-30 1h1m5 0h3m5 0h4m1 0h1m3 0h2m4 0h2m-33 1h3m3 0h4m3 0h2m4 0h1m1 0h2m1 0h5m2 0h1m-24 1h2m1 0h1m1 0h6m5 0h1m3 0h1m1 0h1m-31 1h7m2 0h1m2 0h2m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-32 1h1m5 0h1m3 0h2m2 0h2m1 0h1m2 0h2m2 0h1m3 0h1m2 0h1m-32 1h1m1 0h3m1 0h1m1 0h3m2 0h2m1 0h3m1 0h3m1 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m1 0h1m3 0h2m3 0h1m1 0h2m1 0h4m1 0h1m-32 1h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h1m6 0h1m2 0h3m-29 1h1m5 0h1m1 0h3m3 0h1m2 0h1m1 0h3m2 0h3m2 0h1m-30 1h7m3 0h6m2 0h1m1 0h5m7 0h1"/></svg></details></div>
     </div></article>
-    <article class="card" id="veyay"><div class="card-body">
-      <img class="identity" src="/assets/products/veyay.png" alt="" width="52" height="52">
-      <h3>Veyay</h3><p>Read a source, make a claim and find the passage that supports it. Use the reading coach on your own, at home or in class.</p>
-      <div class="actions"><a class="btn" href="/get/veyay">Get Veyay</a><a href="https://veyay.app/install">Install guide</a><details><summary class="scan-link">Scan to open</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/veyay" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m1 0h1m2 0h2m1 0h1m2 0h5m1 0h1m2 0h7M0 1.5h1m5 0h1m3 0h1m2 0h1m1 0h3m3 0h1m2 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m3 0h1m2 0h6m3 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m4 0h2m1 0h1m4 0h2m1 0h3m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h5m1 0h1m1 0h3m2 0h3m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m3 0h2m3 0h1m1 0h3m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m4 0h1m5 0h1m2 0h1M1 8.5h7m3 0h2m2 0h1m1 0h1m4 0h3m2 0h2m3 0h1M0 9.5h1m2 0h3m5 0h2m2 0h2m1 0h3m2 0h1m2 0h2m1 0h2m1 0h1M2 10.5h1m1 0h1m1 0h2m3 0h1m1 0h4m1 0h1m1 0h2m3 0h1m2 0h1m1 0h2M1 11.5h2m5 0h1m1 0h1m3 0h1m6 0h2m1 0h2m2 0h3m1 0h1M1 12.5h1m4 0h11m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h2M1 13.5h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h3M0 14.5h5m1 0h1m1 0h1m3 0h2m2 0h2m1 0h1m2 0h1m2 0h2m1 0h2m1 0h1M0 15.5h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h3m2 0h4m2 0h2m2 0h2M2 16.5h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m3 0h1M0 17.5h3m1 0h2m2 0h1m1 0h1m3 0h7m2 0h1m2 0h2m1 0h2m1 0h1M0 18.5h1m2 0h1m2 0h1m5 0h1m1 0h1m2 0h2m3 0h1m1 0h2m1 0h2m1 0h1M0 19.5h1m1 0h2m6 0h3m1 0h2m1 0h1m5 0h2m2 0h6M2 20.5h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m3 0h3m1 0h1m2 0h3M0 21.5h1m3 0h2m2 0h1m1 0h1m4 0h2m1 0h1m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1M0 22.5h1m5 0h1m3 0h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h1m3 0h2m1 0h1M0 23.5h1m2 0h1m1 0h1m2 0h2m3 0h2m6 0h3m1 0h2m1 0h3m1 0h1M0 24.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h6m1 0h1m1 0h1m1 0h5m2 0h1M8 25.5h1m2 0h1m2 0h1m1 0h6m2 0h1m3 0h1m1 0h3M0 26.5h7m1 0h2m1 0h1m4 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2M0 27.5h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h5m3 0h4M0 28.5h1m1 0h3m1 0h1m1 0h5m1 0h2m1 0h3m1 0h1m2 0h6m1 0h1M0 29.5h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m2 0h1m1 0h4m2 0h2m2 0h1M0 30.5h1m1 0h3m1 0h1m1 0h2m4 0h1m2 0h3m2 0h1m1 0h1m1 0h2m1 0h2M0 31.5h1m5 0h1m1 0h2m2 0h4m1 0h1m1 0h5m1 0h2m1 0h1m1 0h1M0 32.5h7m2 0h2m4 0h3m1 0h1m2 0h6m3 0h1"/></svg></details></div>
+<article class="card" id="books"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/books.png" alt="" width="52" height="52"><h3 id="dudley-books">Dudley Reads</h3></div><p>Choose a whole book and discuss it with Dudley as you read.</p>
+      <div class="actions"><a class="btn" href="/get/books">Open Dudley Reads</a></div>
+      <details class="install-help"><summary>How to install</summary><p>Open Dudley Reads first, then follow the steps for your device.</p><ul>
+          <li><strong>iPhone or iPad</strong> — In Safari, tap Share, then Add to Home Screen. If offered, turn on Open as Web App and tap Add.</li>
+          <li><strong>Android</strong> — In Chrome’s menu, tap Add to Home screen or Install app.</li>
+          <li><strong>Computer or Chromebook</strong> — In Chrome, use the install icon in the address bar or choose Cast, save, and share, then Install page as app.</li>
+        </ul></details>
     </div></article>
-    <article class="card" id="resilience"><div class="card-body">
-      <img class="identity" src="/assets/products/resilience.png" alt="" width="52" height="52">
-      <h3>Resilience Learning</h3><p>In Resilience Socratic, students read about a difficult choice and discuss what they would do. Built with Resilience Learning for families and classrooms.</p>
-      <div class="actions"><a class="btn" href="/get/resilience">Get Resilience Learning</a><a href="https://resiliencelearning.app/install">Install guide</a><details><summary class="scan-link">Scan to open</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/resilience" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m2 0h1m1 0h3m3 0h2m2 0h1m1 0h1m2 0h7m-33 1h1m5 0h1m2 0h3m3 0h3m1 0h2m3 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h5m1 0h1m4 0h3m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m5 0h1m1 0h1m2 0h3m6 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h6m1 0h4m2 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h2m1 0h3m1 0h3m1 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-22 1h1m5 0h2m2 0h2m-22 1h1m2 0h1m1 0h1m1 0h5m1 0h2m1 0h1m1 0h4m1 0h2m1 0h2m1 0h1m-31 1h6m3 0h1m2 0h3m3 0h1m2 0h1m1 0h1m1 0h1m3 0h3m-30 1h11m1 0h1m1 0h2m2 0h2m1 0h3m3 0h1m1 0h1m-32 1h2m3 0h1m2 0h1m4 0h3m1 0h2m2 0h3m1 0h1m6 0h1m-33 1h1m1 0h1m3 0h7m1 0h3m1 0h6m2 0h1m1 0h2m-29 1h1m1 0h3m1 0h2m4 0h4m2 0h3m1 0h1m3 0h1m2 0h1m-30 1h1m2 0h1m1 0h2m1 0h1m1 0h4m2 0h1m2 0h1m2 0h4m3 0h2m-32 1h1m1 0h1m4 0h4m1 0h1m2 0h1m2 0h1m1 0h2m1 0h4m1 0h1m-28 1h1m1 0h1m2 0h4m2 0h3m1 0h2m1 0h4m1 0h1m1 0h1m1 0h1m2 0h1m-25 1h1m2 0h1m1 0h1m1 0h3m4 0h1m1 0h1m1 0h1m3 0h3m-32 1h1m1 0h2m1 0h2m2 0h1m4 0h1m2 0h2m2 0h3m1 0h1m1 0h1m1 0h1m-30 1h2m3 0h1m3 0h3m1 0h2m1 0h1m1 0h1m2 0h1m5 0h1m3 0h2m-33 1h1m3 0h3m5 0h1m2 0h3m1 0h4m1 0h3m1 0h2m1 0h2m-33 1h2m2 0h2m2 0h1m2 0h2m1 0h5m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-30 1h1m1 0h3m3 0h1m3 0h3m1 0h1m1 0h1m1 0h2m6 0h2m-30 1h1m5 0h3m5 0h4m1 0h1m3 0h2m4 0h2m-33 1h3m3 0h4m3 0h2m4 0h1m1 0h2m1 0h5m2 0h1m-24 1h2m1 0h1m1 0h6m5 0h1m3 0h1m1 0h1m-31 1h7m2 0h1m2 0h2m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-32 1h1m5 0h1m3 0h2m2 0h2m1 0h1m2 0h2m2 0h1m3 0h1m2 0h1m-32 1h1m1 0h3m1 0h1m1 0h3m2 0h2m1 0h3m1 0h3m1 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m1 0h1m3 0h2m3 0h1m1 0h2m1 0h4m1 0h1m-32 1h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h1m6 0h1m2 0h3m-29 1h1m5 0h1m1 0h3m3 0h1m2 0h1m1 0h3m2 0h3m2 0h1m-30 1h7m3 0h6m2 0h1m1 0h5m7 0h1"/></svg></details></div>
+<article class="card" id="college-search"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/college-search.png" alt="" width="52" height="52"><h3>College Search <small>Portage College Guides</small></h3></div><p>Look up a school by name and explore its profile as you build your college list.</p>
+      <div class="actions"><a class="btn" href="/get/college-search">Search colleges</a></div>
+      <details class="install-help"><summary>How to install</summary><p>Open Portage College Guides first, then follow the steps for your device.</p><ul>
+          <li><strong>iPhone or iPad</strong> — In Safari, tap Share, then Add to Home Screen. If offered, turn on Open as Web App and tap Add.</li>
+          <li><strong>Android</strong> — In Chrome’s menu, tap Add to Home screen or Install app.</li>
+          <li><strong>Computer or Chromebook</strong> — In Chrome, use the install icon in the address bar or choose Cast, save, and share, then Install page as app.</li>
+        </ul></details>
     </div></article>
-    <article class="card" id="cour"><div class="card-body">
-      <img class="identity" src="/assets/products/cour.png" alt="" width="52" height="52">
-      <h3>Cour</h3><p>Build a daily character practice. Read a short story, reflect on one question and hear back from Percy, your guide.</p>
-      <div class="actions"><a class="btn" href="/get/cour">Get Cour</a><details><summary class="scan-link">Scan to open</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/cour" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m3 0h1m1 0h1m1 0h2m2 0h4m1 0h1m2 0h7M0 1.5h1m5 0h1m1 0h3m1 0h3m2 0h1m2 0h2m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m1 0h1m7 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m4 0h5m2 0h2m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m3 0h2m3 0h1m5 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m1 0h2m9 0h1m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 7.5h1m1 0h1m1 0h3m3 0h2M1 8.5h3m1 0h2m3 0h1m1 0h2m3 0h2m2 0h1m8 0h2M0 9.5h1m3 0h2m1 0h1m4 0h1m1 0h7m2 0h1m2 0h2m1 0h2m1 0h1M2 10.5h2m2 0h3m3 0h3m1 0h1m1 0h1m2 0h9m1 0h2M0 11.5h5m3 0h3m2 0h2m2 0h1m1 0h1m1 0h2m4 0h1m1 0h1m1 0h2M1 12.5h1m1 0h5m1 0h1m2 0h1m3 0h1m3 0h4m1 0h1m1 0h3m1 0h2M0 13.5h6m1 0h3m4 0h2m4 0h2m2 0h2m1 0h1m1 0h1m1 0h1M1 14.5h2m1 0h4m3 0h1m4 0h1m1 0h4m2 0h1m1 0h2m1 0h2M5 15.5h1m1 0h2m1 0h3m4 0h2m2 0h3m1 0h2m2 0h2M2 16.5h1m1 0h1m1 0h1m1 0h6m1 0h3m2 0h3m2 0h2m1 0h3M0 17.5h2m1 0h3m3 0h1m5 0h4m1 0h1m1 0h5m1 0h2m1 0h2M1 18.5h1m2 0h1m1 0h1m7 0h5m2 0h1m2 0h2m1 0h2m1 0h1M0 19.5h1m1 0h1m2 0h1m1 0h2m5 0h1m5 0h1m1 0h1m3 0h1m1 0h1m2 0h1M1 20.5h1m2 0h1m1 0h2m2 0h2m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1m3 0h3M0 21.5h1m1 0h1m6 0h1m3 0h1m1 0h4m1 0h4m2 0h1m2 0h1m2 0h1M2 22.5h2m1 0h4m1 0h2m1 0h1m2 0h1m1 0h4m1 0h2m1 0h3m1 0h3M1 23.5h1m1 0h2m2 0h2m1 0h1m1 0h2m1 0h1m4 0h1m2 0h1m2 0h2m1 0h1M0 24.5h1m2 0h2m1 0h2m1 0h3m1 0h2m4 0h2m1 0h1m1 0h5m2 0h1M8 25.5h2m3 0h5m1 0h1m1 0h1m1 0h2m3 0h2m1 0h1M0 26.5h7m4 0h2m1 0h1m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1M0 27.5h1m5 0h1m1 0h1m7 0h2m2 0h1m2 0h2m3 0h4M0 28.5h1m1 0h3m1 0h1m2 0h1m1 0h5m3 0h1m2 0h7m1 0h3M0 29.5h1m1 0h3m1 0h1m1 0h4m1 0h1m2 0h4m1 0h3m3 0h1m1 0h4M0 30.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h2M0 31.5h1m5 0h1m1 0h1m3 0h1m4 0h2m1 0h1m1 0h4m1 0h3m2 0h1M0 32.5h7m4 0h5m3 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1"/></svg></details></div>
+  </div></section>
+  <section id="everyday" class="group"><h2>Everyday life</h2><div class="products">
+<article class="card" id="dudley"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/dudley.png" alt="" width="52" height="52"><h3>Dudley</h3></div><p>Think through a question with an AI companion. Keep track of people in your life and save memories in your archive.</p>
+      <div class="actions"><a class="btn" href="/get/dudley">Sign in to Dudley</a></div>
+      <details class="install-help"><summary>How to install</summary><p>Open Dudley first, then follow the steps for your device.</p><ul>
+          <li><strong>iPhone or iPad</strong> — In Safari, tap Share, then Add to Home Screen. If offered, turn on Open as Web App and tap Add.</li>
+          <li><strong>Android</strong> — In Chrome’s menu, tap Add to Home screen or Install app.</li>
+          <li><strong>Computer or Chromebook</strong> — In Chrome, use the install icon in the address bar or choose Cast, save, and share, then Install page as app.</li>
+        </ul></details>
     </div></article>
-    <article class="card" id="books"><div class="card-body">
-      <img class="identity" src="/assets/products/books.png" alt="" width="52" height="52">
-      <h3 id="dudley-books">Dudley Reads</h3><p>Choose a whole book from the shelf, read at your own pace and talk through the text with Dudley.</p>
-      <div class="actions"><a class="btn" href="/get/books">Get Dudley Reads</a></div>
+<article class="card" id="cour"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/cour.png" alt="" width="52" height="52"><h3>Cour</h3></div><p>Build a daily character practice. Read a short story, reflect on one question and hear back from Percy, your guide.</p>
+      <div class="actions"><a class="btn" href="/get/cour">Open Cour</a><details class="transfer"><summary class="scan-link">Scan to open on your phone</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/cour" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m3 0h1m1 0h1m1 0h2m2 0h4m1 0h1m2 0h7M0 1.5h1m5 0h1m1 0h3m1 0h3m2 0h1m2 0h2m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m1 0h1m7 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m4 0h5m2 0h2m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m3 0h2m3 0h1m5 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m1 0h2m9 0h1m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 7.5h1m1 0h1m1 0h3m3 0h2M1 8.5h3m1 0h2m3 0h1m1 0h2m3 0h2m2 0h1m8 0h2M0 9.5h1m3 0h2m1 0h1m4 0h1m1 0h7m2 0h1m2 0h2m1 0h2m1 0h1M2 10.5h2m2 0h3m3 0h3m1 0h1m1 0h1m2 0h9m1 0h2M0 11.5h5m3 0h3m2 0h2m2 0h1m1 0h1m1 0h2m4 0h1m1 0h1m1 0h2M1 12.5h1m1 0h5m1 0h1m2 0h1m3 0h1m3 0h4m1 0h1m1 0h3m1 0h2M0 13.5h6m1 0h3m4 0h2m4 0h2m2 0h2m1 0h1m1 0h1m1 0h1M1 14.5h2m1 0h4m3 0h1m4 0h1m1 0h4m2 0h1m1 0h2m1 0h2M5 15.5h1m1 0h2m1 0h3m4 0h2m2 0h3m1 0h2m2 0h2M2 16.5h1m1 0h1m1 0h1m1 0h6m1 0h3m2 0h3m2 0h2m1 0h3M0 17.5h2m1 0h3m3 0h1m5 0h4m1 0h1m1 0h5m1 0h2m1 0h2M1 18.5h1m2 0h1m1 0h1m7 0h5m2 0h1m2 0h2m1 0h2m1 0h1M0 19.5h1m1 0h1m2 0h1m1 0h2m5 0h1m5 0h1m1 0h1m3 0h1m1 0h1m2 0h1M1 20.5h1m2 0h1m1 0h2m2 0h2m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1m3 0h3M0 21.5h1m1 0h1m6 0h1m3 0h1m1 0h4m1 0h4m2 0h1m2 0h1m2 0h1M2 22.5h2m1 0h4m1 0h2m1 0h1m2 0h1m1 0h4m1 0h2m1 0h3m1 0h3M1 23.5h1m1 0h2m2 0h2m1 0h1m1 0h2m1 0h1m4 0h1m2 0h1m2 0h2m1 0h1M0 24.5h1m2 0h2m1 0h2m1 0h3m1 0h2m4 0h2m1 0h1m1 0h5m2 0h1M8 25.5h2m3 0h5m1 0h1m1 0h1m1 0h2m3 0h2m1 0h1M0 26.5h7m4 0h2m1 0h1m1 0h1m1 0h4m1 0h2m1 0h1m1 0h1M0 27.5h1m5 0h1m1 0h1m7 0h2m2 0h1m2 0h2m3 0h4M0 28.5h1m1 0h3m1 0h1m2 0h1m1 0h5m3 0h1m2 0h7m1 0h3M0 29.5h1m1 0h3m1 0h1m1 0h4m1 0h1m2 0h4m1 0h3m3 0h1m1 0h4M0 30.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h2M0 31.5h1m5 0h1m1 0h1m3 0h1m4 0h2m1 0h1m1 0h4m1 0h3m2 0h1M0 32.5h7m4 0h5m3 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1"/></svg></details></div>
+      <details class="install-help"><summary>How to install</summary><p>Open Cour first, then follow the steps for your device.</p><ul>
+          <li><strong>iPhone or iPad</strong> — In Safari, tap Share, then Add to Home Screen. If offered, turn on Open as Web App and tap Add.</li>
+          <li><strong>Android</strong> — In Chrome’s menu, tap Add to Home screen or Install app.</li>
+          <li><strong>Computer or Chromebook</strong> — In Chrome, use the install icon in the address bar or choose Cast, save, and share, then Install page as app.</li>
+        </ul></details>
     </div></article>
-    <article class="card" id="college-search"><div class="card-body">
-      <img class="identity" src="/assets/products/college-search.png" alt="" width="52" height="52">
-      <h3>Portage College Guides</h3><p>Use College Search to look up a school by name and explore its profile as you build your college list.</p>
-      <div class="actions"><a class="btn" href="/get/college-search">Get Portage College Guides</a></div>
+  </div></section>
+  <section id="travel" class="group"><h2>Travel and cooking</h2><div class="products">
+<article class="card" id="portage"><div class="card-body">
+      <div class="card-title"><img class="identity" src="/assets/products/portage.png" alt="" width="52" height="52"><h3>Portage</h3></div><p>Explore landmarks and plan road trips in Travel. Switch to TV to bring albums and programs to the living room.</p>
+      <div class="actions"><a class="btn" href="/get/portage">Explore Travel</a><a href="https://myportage.app/frame">Open TV</a><details class="transfer"><summary class="scan-link">Scan to open on your phone</summary><svg class="qr" role="img" aria-label="QR code: https://cabildocompanies.com/get/portage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path stroke="#2a2520" d="M0 0.5h7m1 0h3m1 0h3m2 0h5m1 0h1m2 0h7M0 1.5h1m5 0h1m2 0h2m3 0h1m2 0h1m3 0h2m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h4m1 0h5m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h3m3 0h2m2 0h2m1 0h2m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h4m1 0h1m1 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m2 0h2m5 0h1m1 0h3m1 0h1m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h3m1 0h1m4 0h1m1 0h2M1 8.5h7m1 0h2m2 0h1m1 0h3m4 0h1m1 0h1m2 0h2m3 0h1M3 9.5h1m1 0h1m2 0h2m1 0h5m2 0h4m1 0h1m2 0h2m1 0h2m1 0h1M0 10.5h1m2 0h1m2 0h3m1 0h1m2 0h2m3 0h1m1 0h2m3 0h1m2 0h1m1 0h2M0 11.5h1m6 0h3m1 0h1m2 0h1m6 0h2m1 0h2m2 0h3m1 0h1M1 12.5h1m3 0h2m1 0h2m2 0h1m1 0h2m2 0h1m3 0h2m1 0h1m1 0h3m1 0h2M2 13.5h1m5 0h1m3 0h1m3 0h1m3 0h1m2 0h1m1 0h2m3 0h3M0 14.5h1m1 0h1m1 0h1m1 0h3m3 0h3m1 0h4m2 0h1m2 0h2m1 0h2m1 0h1M0 15.5h1m1 0h1m1 0h2m2 0h1m1 0h2m2 0h1m1 0h1m1 0h6m1 0h2m2 0h2M0 16.5h1m2 0h1m1 0h4m4 0h3m2 0h2m2 0h4m1 0h2m3 0h1M0 17.5h1m2 0h2m2 0h1m2 0h1m3 0h2m1 0h5m1 0h1m2 0h2m1 0h2m1 0h1M2 18.5h1m2 0h2m2 0h1m1 0h1m2 0h2m1 0h1m4 0h1m1 0h2m1 0h2m1 0h1M1 19.5h2m4 0h1m1 0h2m1 0h2m3 0h2m2 0h4m2 0h6M0 20.5h1m2 0h1m2 0h2m2 0h1m1 0h2m1 0h1m4 0h1m1 0h1m1 0h1m2 0h3M0 21.5h3m2 0h1m2 0h1m1 0h3m1 0h1m3 0h1m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1M0 22.5h1m1 0h1m3 0h4m1 0h2m2 0h4m1 0h1m3 0h1m3 0h2m1 0h1M0 23.5h1m2 0h2m4 0h1m2 0h5m1 0h1m2 0h2m1 0h3m1 0h3M0 24.5h1m2 0h1m2 0h6m4 0h3m1 0h1m1 0h1m1 0h5m3 0h1M8 25.5h1m2 0h2m1 0h1m1 0h6m2 0h1m3 0h1m1 0h3M0 26.5h7m1 0h2m1 0h1m1 0h1m6 0h5m1 0h1m1 0h1m1 0h2M0 27.5h1m5 0h1m1 0h3m2 0h6m1 0h5m3 0h4M0 28.5h1m1 0h3m1 0h1m1 0h4m1 0h1m5 0h1m1 0h1m2 0h6m1 0h1M0 29.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h5m2 0h1m2 0h3m2 0h2m2 0h1M0 30.5h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h2m1 0h2M0 31.5h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h8m1 0h2m1 0h1m1 0h1M0 32.5h7m2 0h2m1 0h1m1 0h1m2 0h1m1 0h1m2 0h6m3 0h1"/></svg></details></div>
+      <details class="install-help"><summary>How to install</summary><p>Open Portage first, then follow the steps for your device.</p><ul>
+          <li><strong>iPhone or iPad</strong> — In Safari, tap Share, then Add to Home Screen. If offered, turn on Open as Web App and tap Add.</li>
+          <li><strong>Android</strong> — In Chrome’s menu, tap Add to Home screen or Install app.</li>
+          <li><strong>Computer or Chromebook</strong> — In Chrome, use the install icon in the address bar or choose Cast, save, and share, then Install page as app.</li>
+        </ul></details>
     </div></article>
-  </div>
-</section>
-<section class="section" aria-labelledby="more-title">
-  <div class="section-head"><h2 id="more-title">More from Cabildo</h2></div>
-  <div class="secondary">
-    <article><h3>Dudley Cooks</h3><p>Open the recipe collection inside Portage. Sign in to reach your kitchen.</p><a href="https://myportage.app/frame/recipes">Open recipes in Portage</a></article>
-    <article><h3>Routabout</h3><p>An AI workspace for independent professionals and small businesses. Carry the context of a project from one model to the next.</p><a href="https://routabout.ai">Visit Routabout</a></article>
-    <article><h3>Actionable Intelligence</h3><p>Survey research and analysis for organizations that need to understand what people think.</p><a href="https://actint-web-production.up.railway.app/signup">Request access</a></article>
-    <article><h3>PollPilot</h3><p>A survey-weighting tool for research teams preparing and reviewing poll results.</p><a href="mailto:hello@cabildocompanies.com?subject=PollPilot%20inquiry">Ask about PollPilot</a></article>
-  </div>
+<article class="card"><div class="card-body"><h3>Dudley Cooks</h3><p>Open the recipe collection inside Portage. Sign in to reach your kitchen.</p><a href="https://myportage.app/frame/recipes">Sign in for recipes</a></div></article>
+  </div></section>
+  <section id="work" class="group"><h2>Work and research</h2><div class="secondary">
+<article><h3>Routabout</h3><p>An AI workspace for independent professionals and small businesses. Carry the context of a project from one model to the next.</p><a href="https://routabout.ai">Visit Routabout</a></article>
+<article><h3>Actionable Intelligence</h3><p>Survey research and analysis for organizations that need to understand what people think.</p><a href="https://actint-web-production.up.railway.app/signup">Request access</a></article>
+<article><h3>PollPilot</h3><p>A survey-weighting tool for research teams preparing and reviewing poll results.</p><a href="mailto:hello@cabildocompanies.com?subject=PollPilot%20inquiry">Ask about PollPilot</a></article>
+  </div></section>
 </section>
 <div class="rule-wrap"><div class="rule"></div></div>
 <section class="section about" id="house"><div class="section-head"><h2>About Cabildo Companies</h2></div>
@@ -300,7 +229,8 @@ footer{max-width:1120px;margin:0 auto;padding:36px 52px 48px;display:flex;justif
     <a href="https://myportage.app/travel/creators">Portage creators</a>
     <a href="/privacy">Privacy Policy</a>
     <a href="/sms-terms">SMS Terms</a>
-    <a href="/dudley-sms-optin">Text Dudley</a>
+    <a href="/dudley-sms-optin">How texting Dudley works</a>
+    <a href="https://admin.cabildocompanies.com/login">Staff sign-in</a>
   </div>
 </footer>
 
