@@ -30,7 +30,7 @@
     },
     {
       "source": "/get/portage",
-      "destination": "https://myportage.app",
+      "destination": "https://myportage.app/travel",
       "permanent": false
     },
     {
@@ -46,6 +46,16 @@
     {
       "source": "/get/portage/creators",
       "destination": "https://myportage.app/travel/creators",
+      "permanent": false
+    },
+    {
+      "source": "/get/books",
+      "destination": "https://dudleyreads.com",
+      "permanent": false
+    },
+    {
+      "source": "/get/college-search",
+      "destination": "https://portagecollegeguides.com",
       "permanent": false
     }
   ],
